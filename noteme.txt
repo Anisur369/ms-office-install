@@ -1,0 +1,24 @@
+cd c:/office 2024
+setup /configure configuration.xml
+C:\Program Files\Microsoft Office\Office16
+cscript ospp.vbs /dstatus
+SKU ID: 8d368fc1-9470-4be2-8d66-90e836cbb051
+ospprearm.exe 
+
+
+
+
+
+
+
+
+
+
+
+
+https://youtu.be/do2C_tJoeyI?si=zUORzHHv2rFfWEcr
+
+
+PRODUCT ID: 00502-40000-00000-AA173
+SKU ID: 8d368fc1-9470-4be2-8d66-90e836cbb051
+LICENSE NAME: Office 24, Office24ProPlus2024VL_KMS_Client_AE edition
